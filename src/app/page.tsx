@@ -1,25 +1,18 @@
-import { Footer } from "@/components/layout/footer";
 import { HeroSection } from "@/components/sections/hero-section";
-import { AboutSection } from "@/components/sections/about-section";
-import { FeaturedStartupSection } from "@/components/sections/featured-startup-section";
-import { ProjectsSection } from "@/components/sections/projects-section";
-import { SideQuestsSection } from "@/components/sections/side-quests-section";
-import { SkillsSection } from "@/components/sections/skills-section";
+import { LabSection } from "@/components/sections/lab-section";
 
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
-      <main className="flex-1">
+       <video autoPlay loop muted playsInline className="fixed inset-0 w-full h-full object-cover z-0">
+        <source src="https://res.cloudinary.com/dfonotyfb/video/upload/v1775585556/dds3_1_rqhg7x.mp4" type="video/mp4" />
+      </video>
+      <div className="fixed inset-0 bg-background/90 z-10" />
+      
+      <main className="flex-1 relative z-20">
         <HeroSection />
-        <div className="space-y-32 md:space-y-48 py-24 md:py-32 container mx-auto px-4">
-          <AboutSection />
-          <FeaturedStartupSection />
-          <ProjectsSection />
-          <SideQuestsSection />
-          <SkillsSection />
-        </div>
+        <LabSection />
       </main>
-      <Footer />
     </div>
   );
 }

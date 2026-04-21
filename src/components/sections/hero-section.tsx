@@ -1,12 +1,7 @@
 
 export function HeroSection() {
   return (
-    <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover z-0">
-        <source src="https://res.cloudinary.com/dfonotyfb/video/upload/v1775585556/dds3_1_rqhg7x.mp4" type="video/mp4" />
-      </video>
-      <div className="absolute inset-0 bg-background/70 z-10" />
-      
+    <section id="hero" className="relative min-h-screen flex items-center justify-center">
       <div className="container mx-auto px-4 z-20 relative w-full h-full flex flex-col justify-center text-center md:text-left">
           <div className="grid md:grid-cols-2 items-center gap-x-8 gap-y-12 w-full max-w-7xl mx-auto">
               <div className="flex flex-col items-center md:items-start">
