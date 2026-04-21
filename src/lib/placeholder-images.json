@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "ashground",
+      "description": "Abstract network visualization for Ashground project.",
+      "imageUrl": "https://picsum.photos/seed/ashground/600/400",
+      "imageHint": "abstract network"
+    },
+    {
+      "id": "atomican",
+      "description": "Futuristic circuit board for Atomican project.",
+      "imageUrl": "https://picsum.photos/seed/atomican/600/400",
+      "imageHint": "futuristic circuit"
+    },
+    {
+      "id": "ai-school",
+      "description": "Glowing brain neural network for AI School project.",
+      "imageUrl": "https://picsum.photos/seed/aischool/600/400",
+      "imageHint": "glowing brain"
+    }
+  ]
 }
