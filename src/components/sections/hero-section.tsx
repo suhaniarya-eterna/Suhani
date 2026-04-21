@@ -1,6 +1,3 @@
-import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
-import Link from 'next/link';
 
 export function HeroSection() {
   return (
@@ -18,17 +15,6 @@ export function HeroSection() {
                       <span className="block text-foreground">Suhani</span>
                       <span className="block text-primary">Arya</span>
                   </h1>
-                  <div className="mt-12 flex items-center gap-4">
-                      <Button asChild size="lg" className="group">
-                          <Link href="#projects">
-                          Explore My Work
-                          <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
-                          </Link>
-                      </Button>
-                      <Button asChild variant="outline" size="lg">
-                          <Link href="#about">About Me</Link>
-                      </Button>
-                  </div>
               </div>
 
               <div className="md:pt-20 justify-self-center md:justify-self-start">
