@@ -1,12 +1,10 @@
 import { Card } from "@/components/ui/card";
 import Image from "next/image";
 import { Code, Rocket, Infinity as InfinityIcon, BrainCircuit } from "lucide-react";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import labHeroImage from "@/lib/Screenshot 2026-04-22 010421.png";
 import { Badge } from "@/components/ui/badge";
 
 export function LabSection() {
-    const labImage = PlaceHolderImages.find(p => p.id === 'lab-hero');
-
     const features = [
         { icon: Code, title: "Self-Taught", description: "Always Learning" },
         { icon: Rocket, title: "10+", description: "Projects Built" },
@@ -54,15 +52,13 @@ export function LabSection() {
                     </div>
 
                     <div className="relative min-h-[400px] lg:min-h-0 w-full h-full">
-                        {labImage && (
-                            <Image
-                                src={labImage.imageUrl}
-                                alt="Digital lab environment"
-                                fill
-                                className="object-cover"
-                                data-ai-hint={labImage.imageHint}
-                            />
-                        )}
+                        <Image
+                            src={labHeroImage}
+                            alt="Digital lab environment"
+                            fill
+                            className="object-cover"
+                            data-ai-hint="coding fantasy landscape"
+                        />
                         <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent lg:bg-gradient-to-r lg:from-card lg:via-card/50 lg:to-transparent" />
 
                         <div className="absolute inset-0">

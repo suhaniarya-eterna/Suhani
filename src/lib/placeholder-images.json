@@ -23,12 +23,6 @@
       "description": "A cute purple and black mini robot.",
       "imageUrl": "https://picsum.photos/seed/robot/200/200",
       "imageHint": "mini robot"
-    },
-    {
-      "id": "lab-hero",
-      "description": "A girl coding on a laptop in a fantasy landscape under a starry sky.",
-      "imageUrl": "/home/user/studio/src/lib/Screenshot 2026-04-22 010421.png",
-      "imageHint": "coding fantasy landscape"
     }
   ]
 }
