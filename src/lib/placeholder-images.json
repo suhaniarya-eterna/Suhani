@@ -17,6 +17,12 @@
       "description": "Glowing brain neural network for AI School project.",
       "imageUrl": "https://picsum.photos/seed/aischool/600/400",
       "imageHint": "glowing brain"
+    },
+    {
+      "id": "mini-robot",
+      "description": "A cute purple and black mini robot.",
+      "imageUrl": "https://picsum.photos/seed/robot/200/200",
+      "imageHint": "mini robot"
     }
   ]
 }
