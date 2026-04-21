@@ -36,7 +36,7 @@ export function Footer() {
           ))}
         </div>
         <p className="text-sm text-muted-foreground min-h-[1.25rem]">
-          {year && `© ${year} Nexus Lab. All Rights Reserved.`}
+          {year && `© ${year} Suhani Arya. All Rights Reserved.`}
         </p>
       </div>
     </footer>

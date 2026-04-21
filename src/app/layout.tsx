@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Nexus Lab',
+  title: 'Suhani Arya',
   description: 'A digital lab where ideas are being built in real time.',
 };
 

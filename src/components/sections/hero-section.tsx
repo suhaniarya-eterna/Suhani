@@ -9,16 +9,9 @@ export function HeroSection() {
       </video>
       <div className="absolute inset-0 bg-black/60 z-10" />
       <div className="container mx-auto px-4 text-center z-20">
-        <h1 className="font-headline text-4xl md:text-7xl lg:text-8xl font-bold tracking-tighter mb-4">
-          Innovating at the <br />
-          <span className="relative inline-block">
-            Edge of Tomorrow
-            <span className="absolute -bottom-2 left-0 w-full h-1 bg-primary/80 rounded-full glow-primary" />
-          </span>
+        <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter mb-8 max-w-4xl mx-auto">
+          Hey, I’m Suhani Arya — a little chaos, a lot of building, trying to make AI more human.
         </h1>
-        <p className="text-lg md:text-xl text-foreground/80 max-w-2xl mx-auto mb-8">
-          A digital lab for a teenage founder and developer, crafting futuristic ideas and ambitious projects with code.
-        </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Button size="lg" asChild className="animate-soft-pulse">
             <Link href="#projects">Explore My Work</Link>
