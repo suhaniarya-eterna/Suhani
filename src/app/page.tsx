@@ -6,7 +6,6 @@ import { FeaturedStartupSection } from "@/components/sections/featured-startup-s
 import { ProjectsSection } from "@/components/sections/projects-section";
 import { SideQuestsSection } from "@/components/sections/side-quests-section";
 import { SkillsSection } from "@/components/sections/skills-section";
-import { ConceptLabSection } from "@/components/sections/concept-lab-section";
 
 export default function Home() {
   return (
@@ -20,7 +19,6 @@ export default function Home() {
           <ProjectsSection />
           <SideQuestsSection />
           <SkillsSection />
-          <ConceptLabSection />
         </div>
       </main>
       <Footer />
