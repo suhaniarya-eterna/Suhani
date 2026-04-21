@@ -17,7 +17,7 @@ body {
     --popover: 250 20% 10%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 250 80% 60%;
+    --primary: 240 80% 60%;
     --primary-foreground: 0 0% 98%;
 
     --secondary: 250 20% 20%;
@@ -34,7 +34,7 @@ body {
 
     --border: 250 20% 25%;
     --input: 250 20% 25%;
-    --ring: 220 80% 70%;
+    --ring: 240 80% 70%;
 
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
