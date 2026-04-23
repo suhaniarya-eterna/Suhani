@@ -32,11 +32,16 @@ export function LabSection() {
 
                         <div className="text-lg text-muted-foreground mt-6 space-y-4 max-w-xl">
                             <p>
-                                I'm a self-taught developer and teenage founder driven by a passion for building innovative technology.
-                                My work explores the intersection of artificial intelligence, decentralized systems, and user-centric design.
+                                I'm Suhani Arya — a self-taught developer, teenage founder, and chronic builder of things that probably shouldn't exist yet.
                             </p>
                             <p>
-                                This lab is my personal space to experiment, build, and share my journey.
+                                I started with a question: what if technology could actually feel human? That question turned into Questonin — and from there, into a string of projects exploring the edges of AI, game design, and real human connection.
+                            </p>
+                            <p>
+                                My work lives at the intersection of code and meaning. Whether I'm building a Unity game, designing an AI tool, or creating a space for people to feel less alone online — the goal is always the same: make something that matters to a real person.
+                            </p>
+                            <p>
+                                I graduate in 2027. More than excited to build and see whats more to build
                             </p>
                         </div>
 
