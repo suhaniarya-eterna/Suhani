@@ -19,9 +19,6 @@ export function Footer() {
           <p className="text-muted-foreground mt-4 text-lg">
             If you're building something real, thinking something wild, or just want to talk about AI, games, or the universe — I'm already interested.
           </p>
-          <p className="mt-4 text-primary">
-            I reply when something resonates ⚡
-          </p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mt-12">
