@@ -5,13 +5,6 @@ import labHeroImage from "@/lib/Screenshot 2026-04-22 010421.png";
 import { Badge } from "@/components/ui/badge";
 
 export function LabSection() {
-    const features = [
-        { icon: Code, title: "Self-Taught", description: "Always Learning" },
-        { icon: Rocket, title: "10+", description: "Projects Built" },
-        { icon: InfinityIcon, title: "∞", description: "Ideas Exploring" },
-        { icon: BrainCircuit, title: "AI x Human", description: "My Focus" },
-    ];
-
     const imageTags = [
         { label: "AI", style: { top: '20%', left: '35%' } },
         { label: "Systems", style: { top: '30%', right: '15%' } },
@@ -46,13 +39,26 @@ export function LabSection() {
                         </div>
 
                         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-12">
-                            {features.map((feature, index) => (
-                                <div key={index} className="p-4 rounded-lg hover:bg-primary/5 transition-all">
-                                    <feature.icon className="w-7 h-7 text-primary mb-3" />
-                                    <h3 className="font-headline font-bold text-xl">{feature.title}</h3>
-                                    <p className="text-sm text-muted-foreground">{feature.description}</p>
-                                </div>
-                            ))}
+                            <div className="p-4 rounded-lg bg-primary/5 transition-all">
+                                <Code className="w-7 h-7 text-primary mb-3" />
+                                <h3 className="font-headline font-bold text-xl leading-tight">Self-<br/>Taught</h3>
+                                <p className="text-sm text-muted-foreground mt-1">Always<br/>Learning</p>
+                            </div>
+                            <div className="p-4 rounded-lg hover:bg-primary/5 transition-all">
+                                <Rocket className="w-7 h-7 text-primary mb-3" />
+                                <h3 className="font-headline font-bold text-xl leading-tight">10+</h3>
+                                <p className="text-sm text-muted-foreground mt-1">Projects<br/>Built</p>
+                            </div>
+                            <div className="p-4 rounded-lg hover:bg-primary/5 transition-all">
+                                <InfinityIcon className="w-7 h-7 text-primary mb-3" />
+                                <h3 className="font-headline font-bold text-xl leading-tight">∞</h3>
+                                <p className="text-sm text-muted-foreground mt-1">Ideas<br/>Exploring</p>
+                            </div>
+                            <div className="p-4 rounded-lg hover:bg-primary/5 transition-all">
+                                <BrainCircuit className="w-7 h-7 text-primary mb-3" />
+                                <h3 className="font-headline text-xl leading-tight">AI x<br/><span className="font-bold">Human</span></h3>
+                                <p className="text-sm text-muted-foreground mt-1">My<br/>Focus</p>
+                            </div>
                         </div>
                     </div>
 
