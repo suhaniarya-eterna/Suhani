@@ -2,11 +2,11 @@ import { Badge } from "@/components/ui/badge";
 
 export function SkillsSection() {
   const skillCategories = {
-    "Languages": ["TypeScript", "Python", "Rust", "Solidity"],
-    "Frameworks": ["Next.js", "React", "Node.js", "Tailwind CSS"],
-    "Technologies": ["Docker", "Firebase", "Vercel", "GraphQL"],
-    "AI / ML": ["TensorFlow", "PyTorch", "LangChain", "Genkit"],
-    "Web3": ["Ethers.js", "Hardhat", "IPFS", "The Graph"],
+    "Languages": ["Python", "C#"],
+    "Development": ["Unity Game Development", "Mobile App Development", "Backend Integration", "API Integration"],
+    "Tools": ["Git", "GitHub", "Supabase", "Linux"],
+    "AI & Exploration": ["OpenAI API", "Prompt Engineering", "AI Model Integration", "Client-Side AI Experiments"],
+    "Platforms & Deploy": ["Vercel", "Web", "Android"],
   };
 
   return (
