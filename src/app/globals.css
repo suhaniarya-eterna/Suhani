@@ -17,7 +17,7 @@ body {
     --popover: 250 20% 10%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 220 80% 60%;
+    --primary: 250 70% 65%;
     --primary-foreground: 0 0% 98%;
 
     --secondary: 250 20% 20%;
@@ -26,7 +26,7 @@ body {
     --muted: 250 20% 20%;
     --muted-foreground: 0 0% 63.9%;
 
-    --accent: 220 80% 70%;
+    --accent: 250 70% 75%;
     --accent-foreground: 250 20% 10%;
 
     --destructive: 0 62.8% 30.6%;
@@ -34,7 +34,7 @@ body {
 
     --border: 250 20% 25%;
     --input: 250 20% 25%;
-    --ring: 220 80% 70%;
+    --ring: 250 70% 75%;
 
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;

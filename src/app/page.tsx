@@ -1,5 +1,8 @@
+import { Footer } from "@/components/layout/footer";
 import { HeroSection } from "@/components/sections/hero-section";
 import { LabSection } from "@/components/sections/lab-section";
+import { SkillsSection } from "@/components/sections/skills-section";
+import { SystemsSection } from "@/components/sections/systems-section";
 
 export default function Home() {
   return (
@@ -11,7 +14,12 @@ export default function Home() {
       
       <main className="flex-1 relative z-20">
         <HeroSection />
-        <LabSection />
+        <div className="space-y-24 md:space-y-32 my-24 md:my-32">
+          <LabSection />
+          <SystemsSection />
+          <SkillsSection />
+        </div>
+        <Footer />
       </main>
     </div>
   );
