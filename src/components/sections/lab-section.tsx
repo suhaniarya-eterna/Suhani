@@ -1,3 +1,4 @@
+
 import { Card } from "@/components/ui/card";
 import Image from "next/image";
 import { Code, Rocket, Infinity as InfinityIcon, BrainCircuit } from "lucide-react";
@@ -81,19 +82,16 @@ export function LabSection() {
                         </div>
                     </div>
                 </div>
-                <div className="relative border-t border-primary/20 flex justify-center items-center h-24">
-                    <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
-                         <div className="w-2 h-2 rounded-full bg-primary ring-4 ring-card" />
-                    </div>
-                    <div className="flex justify-center items-center gap-6 md:gap-8 font-headline tracking-widest uppercase text-sm text-muted-foreground">
+                <div className="border-t border-primary/20 flex justify-center items-center py-6">
+                    <div className="flex justify-center items-center gap-x-6 md:gap-x-8 font-headline tracking-widest uppercase text-sm text-muted-foreground">
                         <span>Experiment</span>
-                        <div className="w-1.5 h-1.5 bg-primary/50 rounded-full" />
-                        <span>Build</span>
-                         <div className="w-1.5 h-1.5 bg-primary/50 rounded-full" />
+                        <div className="w-1 h-1 bg-muted-foreground rounded-full" />
+                        <div className="flex items-center gap-x-2.5">
+                           <div className="w-2 h-2 bg-primary rounded-full" />
+                           <span className="text-foreground font-medium">Build</span>
+                        </div>
+                        <div className="w-1 h-1 bg-muted-foreground rounded-full" />
                         <span>Share</span>
-                    </div>
-                    <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center space-y-1">
-                        <div className="w-px h-8 bg-gradient-to-t from-primary/50 to-transparent"/>
                     </div>
                 </div>
             </Card>
